@@ -1,0 +1,118 @@
+.main
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    gap:50px
+}
+
+
+
+.main__Form-add
+{
+    background-color: #fcf2ea;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0px 10px 10px rgba(0, 0, 0, 0.09);
+}
+
+.main__Form
+{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 25px;
+    justify-content: center;
+    align-items: center;
+}
+
+.main__Form input
+{
+    padding: 18px 14px ;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 6px;
+}
+.main__Form button
+{
+    padding: 18px 14px ;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 6px;
+    max-width: 170px;
+}
+
+.main__list-task
+{
+    background-color: #fcf2ea;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0px 10px 10px rgba(0, 0, 0, 0.09);
+    align-items: center;
+    justify-content: center;
+    max-width: min-content;
+    min-width: 350px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+
+
+.di
+{
+    background-color: #e0c9ba;
+    border-radius: 6px;
+    padding: 15px 12px;
+    max-width: 250px;
+    word-wrap: break-word;
+}
+
+
+.drink
+{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap:15px;
+}
+
+.drinks
+{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap:15px;
+}
+
+.main__Form-lessoner
+{
+     display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 25px;
+    justify-content: center;
+    align-items: center;
+}
+
+.main__Form-lessoner input
+{
+    padding: 18px 14px ;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 6px;
+}
+
+.main__Form-lessoner button
+{
+    padding: 18px 14px ;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 6px;
+    max-width: 170px;
+}
+
+.main--Two
+{
+    display: none;
+}
